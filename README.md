@@ -12,7 +12,7 @@ I build web platforms people can use today, and a 3D-printed robotic finger I'm 
 
 ### Robotics and hardware
 
-- **Supernumerary robotic finger** (in progress): an extra 3D-printed finger worn on the side of the hand. The mechanical design is on its 16th version; transmission and control come next. *Fusion 360, Arduino*
+- **Supernumerary robotic finger** (in progress): an extra 3D-printed finger worn on the side of the hand. The mechanical design is on its 16th version; it will be driven by servos on the arm, controlled by muscle signals (sEMG). *Fusion 360, Arduino*
 - **AR glasses** (early prototype): 3D-printed frame, four iterations so far.
 - **[Cyber Drone: Overdrive](https://github.com/luk4sk4/juegoRobotConquer)**: a 2D arcade shooter split into ROS 1 nodes, with a ROS 2 listener over ros1_bridge (see the ROS branch). *Python, Pygame, ROS*
 
