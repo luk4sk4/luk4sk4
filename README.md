@@ -18,6 +18,9 @@ I build web platforms people can use today, and a 3D-printed robotic finger I'm 
 
 ### Other things I've made
 
+- **[Careta](https://github.com/luk4sk4/careta)**: an Android app that copies your photos, videos and documents with someone else's metadata, with no internet permission. [Try it in the browser](https://luk4sk4.github.io/careta/). *Kotlin*
+- **[PERFACT](https://github.com/luk4sk4/perfact-demo)**: an editor for Spanish and English that finds papers for and against each sentence and checks every quote word for word. [Demo](https://luk4sk4.github.io/perfact-demo/). *TypeScript, React, Python*
+- **[Infited](https://github.com/luk4sk4/infited-demo)**: a new idea every day in a 3D scene you can touch, with its papers. In Spanish. [Demo](https://luk4sk4.github.io/infited-demo/). *Python, three.js*
 - **[k4cher](https://github.com/luk4sk4/k4cher)**: a calm Android launcher that adds friction before distracting apps. Fork of Supernova.
 - **[Centralita](https://luk4sk4.github.io/centralita-demo/)**: my personal Telegram agent, running on a laptop at home. Demo and build guide. *Python, Claude Code*
 - **[friendsclub](https://luk4sk4.github.io/friendsclub-demo/)**: a private social app for my friends, with multiplayer games. The demo lets you play against bots. *React Native, Expo, TypeScript*
