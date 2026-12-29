@@ -1,7 +1,7 @@
 ## Hi, I'm Lucas
 
 Robotics Engineering student at Universidad Carlos III de Madrid (UC3M).
-I build web platforms people can use today, and a 3D-printed robotic finger I'm still figuring out.
+I build web platforms people can use today, plus a 3D-printed robotic finger and some AR running glasses I'm still figuring out.
 
 [kowalski.page](https://kowalski.page) · [LinkedIn](https://www.linkedin.com/in/lucas-rodr%C3%ADguez-kowalski-136b3628b/)
 
@@ -12,8 +12,8 @@ I build web platforms people can use today, and a 3D-printed robotic finger I'm 
 
 ### Robotics and hardware
 
-- **Supernumerary robotic finger** (in progress): an extra 3D-printed finger worn on the side of the hand. The mechanical design is on its 16th version; it will be driven by servos on the arm, controlled by muscle signals (sEMG). *Fusion 360, Arduino*
-- **AR glasses** (early prototype): 3D-printed frame, four iterations so far.
+- **[MCRF](https://kowalski.page/en/projects/dedo-robotico/)** (in progress): an extra 3D-printed finger worn on the side of the hand. The mechanical design is on its 17th version; it will be driven by servos on the arm, controlled by muscle signals (sEMG). *Fusion 360, Arduino*
+- **[AR glasses](https://kowalski.page/en/projects/gafas-ar/)** (in progress): running glasses that show the way with a blurry light on a transparent OLED, which moves towards the next turn. The phone app plans routes on OpenStreetMap streets. The frame is on its fifth version, not printed yet. *Python, Raspberry Pi, React Native, Fusion 360*
 - **[Cyber Drone: Overdrive](https://github.com/luk4sk4/juegoRobotConquer)**: a 2D arcade shooter split into ROS 1 nodes, with a ROS 2 listener over ros1_bridge (see the ROS branch). *Python, Pygame, ROS*
 
 ### Other things I've made
